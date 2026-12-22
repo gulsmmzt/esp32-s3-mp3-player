@@ -5,7 +5,7 @@ ESP32-S3 tabanlı, ekranlı ve butonlu bir MP3 çalar. Müzikler SD kartta deği
 > **Ders:** Microprocessors and Microcontrollers – Ara Dönem Projesi
 > **Öğretim üyesi:** Ahmet Gürhanlı
 > **Grup:** Hayrunnisa Gökduman (23040102066), Gülsüm Özata (23040102075)
-> **GitHub:** `<DEPO LİNKİ>`
+> **GitHub:** https://github.com/gulsmmzt/esp32-s3-mp3-player
 
 ![Blok diyagram](docs/blok_diyagram.png)
 
